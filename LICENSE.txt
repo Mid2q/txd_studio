@@ -1,0 +1,102 @@
+TXD Studio
+Non-Commercial Software License Agreement
+
+Copyright (c) 2026 TXD Studio. All rights reserved.
+
+1. Definitions
+
+“Software” refers to the application TXD Studio and all associated files distributed with it.
+
+“Author” refers to the copyright holder of the Software.
+
+“User” refers to any individual or legal entity installing, copying, or using the Software.
+
+2. Grant of License
+
+The Author grants the User a limited, non-exclusive, non-transferable license to install and use the Software free of charge strictly for personal, educational, or other non-commercial purposes.
+
+3. Distribution
+
+The User may distribute unmodified copies of the Software provided that:
+
+* The Software is distributed free of charge.
+* This license agreement is included with every copy.
+* No files of the Software are modified, removed, or replaced.
+
+4. Restrictions
+
+The User may NOT:
+
+* Sell, rent, lease, sublicense, or otherwise commercially exploit the Software.
+* Use the Software as part of any commercial product or service.
+* Modify, reverse engineer, decompile, or disassemble the Software.
+* Distribute modified versions of the Software.
+
+5. Intellectual Property
+
+The Software is licensed, not sold. All rights, title, and interest in and to the Software remain the exclusive property of the Author.
+
+6. No Warranty
+
+The Software is provided "AS IS", without warranty of any kind, express or implied. The Author shall not be liable for any damages arising from the use of the Software or inability to use it.
+
+7. Termination
+
+This license automatically terminates if the User violates any of the terms of this agreement.
+
+8. Acceptance
+
+By installing, copying, or using the Software, the User agrees to be bound by the terms of this license.
+
+---
+
+TXD Studio
+Лицензионное соглашение на использование программного обеспечения
+(Некоммерческая лицензия)
+
+Copyright (c) 2026 TXD Studio. Все права защищены.
+
+1. Определения
+
+«Программное обеспечение» означает приложение TXD Studio и все файлы, распространяемые вместе с ним.
+
+«Автор» означает правообладателя программного обеспечения.
+
+«Пользователь» означает любое физическое или юридическое лицо, которое устанавливает, копирует или использует программное обеспечение.
+
+2. Предоставление лицензии
+
+Автор предоставляет Пользователю ограниченную, неисключительную и непередаваемую лицензию на установку и использование программного обеспечения бесплатно исключительно для личных, образовательных или иных некоммерческих целей.
+
+3. Распространение
+
+Пользователь имеет право распространять неизменённые копии программного обеспечения при соблюдении следующих условий:
+
+* Программное обеспечение распространяется бесплатно.
+* Данное лицензионное соглашение включено в каждую копию программы.
+* Файлы программного обеспечения не изменяются, не удаляются и не заменяются.
+
+4. Ограничения
+
+Пользователю запрещается:
+
+* Продавать, сдавать в аренду, лицензировать или иным образом использовать программное обеспечение в коммерческих целях.
+* Использовать программное обеспечение как часть коммерческого продукта или сервиса.
+* Модифицировать, декомпилировать, дизассемблировать или производить обратную разработку программного обеспечения.
+* Распространять изменённые версии программного обеспечения.
+
+5. Интеллектуальная собственность
+
+Программное обеспечение предоставляется по лицензии, а не продаётся. Все права, включая право собственности и интеллектуальные права на программное обеспечение, принадлежат исключительно Автору.
+
+6. Отказ от гарантий
+
+Программное обеспечение предоставляется «КАК ЕСТЬ» без каких-либо явных или подразумеваемых гарантий. Автор не несёт ответственности за любой ущерб, возникший в результате использования или невозможности использования программного обеспечения.
+
+7. Прекращение действия лицензии
+
+Данная лицензия автоматически прекращает своё действие в случае нарушения Пользователем любого из условий настоящего соглашения.
+
+8. Принятие условий
+
+Устанавливая, копируя или используя программное обеспечение, Пользователь подтверждает своё согласие с условиями данной лицензии.
