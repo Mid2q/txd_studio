@@ -21,6 +21,7 @@ They can be used for previewing, extracting, and transferring textures into a re
 however, the main purpose of the program remains the same: to be a convenient RenderWare TXD archive editor for classic GTA games.
 Support for building `.wtd` and `.ytd` archives will be added in the future.
 
+[Download](https://github.com/Mid2q/txd_studio/releases)
 ---
 
 ![Preview](txd_studio_preview/txd_studio_preview_1.png)
