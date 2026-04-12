@@ -21,6 +21,7 @@ GTA IV `.wtd` и GTA V / RDR2 `.ytd`, но именно как source archive д
 однако основное назначение программы остается прежним: быть удобным редактором RenderWare TXD-архивов для классических GTA.
 Поддержка сборки `.wtd` и `.ytd` архивов будет реализована в будущем.
 
+[Скачать](https://github.com/Mid2q/txd_studio/releases)
 ---
 ![Preview](txd_studio_preview/txd_studio_preview_1.png)
 
