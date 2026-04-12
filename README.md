@@ -15,7 +15,7 @@ The editor is built around a practical modding workflow where all core operation
 Archive browsing, working with individual textures, and quick image edits
 Tools such as Seamless, Stamp, Snow, and Resize, as well as mipmap pipeline settings and save parameters.
 
-Additionally, TXD Studio can open some newer Rockstar archives, such as:
+Additionally, TXD Studio can open some newer RAGE archives, such as:
 GTA IV `.wtd` and GTA V / RDR2 `.ytd`, but only as source archives for the current session.
 They can be used for previewing, extracting, and transferring textures into a regular TXD,
 however, the main purpose of the program remains the same: to be a convenient RenderWare TXD archive editor for classic GTA games.
